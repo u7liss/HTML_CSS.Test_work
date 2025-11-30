@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>Dasteen's blog</title>
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<style>
+
+</style>
+
+<body>
+	<header class="header">
+		<div class="header__top">
+			<div class="container">
+
+				<div class="header__inner">
+
+					<a class="logo" href="#"><img src="images/logo.svg" alt=""></a>
+
+					<nav class="menu">
+						<ul class="menu__list">
+							<li class="menu__item"><a class="menu__link" href="#">Home</a></li>
+							<li class="menu__item"><a class="menu__link" href="#category">Category</a></li>
+							<li class="menu__item"><a class="menu__link" href="#">About Me</a></li>
+						</ul>
+
+						<form action="/search" method="get">
+							<div class="search-container">
+
+								<input class="search-input" type="text" name="q" placeholder="Поиск..." required>
+
+								<button type="submit" class="search-button">
+									<img class="search-icon" src="images/search-icon.png" alt="search-icon">Search
+								</button>
+							</div>
+						</form>
+
+						<a href="#" class="buy-coffee-button"><img src="images/buymeacoffee-icon.svg" alt="">buy Me a Coffee</a>
+					</nav>
+
+				</div>
+
+			</div>
+		</div>
+		<!-- -----------------header__info----------------------- -->
+
+		<div class="header__info">
+			<div class="container">
+
+				<div class="info__inner">
+
+					<div class="info__left">
+						<h1 class="info__title">Hi, i’m Dasteen
+							Front end dev</h1>
+						<p class="info__text">On this blog I share tips and tricks, frameworks, projects, tutorials, etc.
+							Make sure you subscribe to get the latest updates</p>
+
+						<form class="form">
+							<input class="info__input" type="text" placeholder="Enter your email here....">
+							<button class="info__btn" type="submit">Subscribe</button>
+						</form>
+
+					</div>
+
+					<div class="info__right">
+						<img class="info__img" src="images/learn-code.png" alt="">
+					</div>
+
+				</div>
+
+
+			</div>
+
+		</div>
+	</header>
+
+	<main class="main">
+		<div class="main__classification">
+			<section id="category" class="category">
+				<div class="container">
+
+					<div class="category__top">
+						<h3>Browse the category</h3>
+						<a href="#">see all category
+							<svg class="icon" width="7" height="15" viewBox="0 0 7 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M1.42694 0.156494C1.56761 0.173496 1.70287 0.223983 1.82343 0.303955C1.94256 0.383035 2.04476 0.489022 2.12518 0.613525L6.22968 6.59888L6.28046 6.67798C6.39149 6.86777 6.45036 7.09115 6.45038 7.3186C6.45038 7.57849 6.3734 7.83303 6.22968 8.03833L6.2287 8.03931L1.97968 14.0256C1.88143 14.1648 1.75447 14.2775 1.60858 14.3518C1.46578 14.4244 1.30917 14.4567 1.15155 14.4475C0.910764 14.448 0.681764 14.3498 0.503113 14.176C0.402713 14.0783 0.320345 13.9597 0.260925 13.8274C0.201563 13.6952 0.166046 13.5508 0.15448 13.4036C0.142959 13.2563 0.156013 13.1078 0.193542 12.9661C0.231052 12.8244 0.291913 12.6915 0.374207 12.5754L0.375183 12.5745L4.12128 7.31177L0.508972 2.04028V2.03931C0.428175 1.92213 0.368065 1.78878 0.332214 1.64673C0.296233 1.50412 0.284677 1.35467 0.298035 1.20728C0.311406 1.06001 0.350176 0.91684 0.411316 0.7854C0.472519 0.653884 0.555496 0.535837 0.65741 0.439697C0.758778 0.336303 0.878471 0.256702 1.00995 0.207275C1.1437 0.15705 1.28613 0.139511 1.42694 0.156494Z"
+									stroke="#2B2C34" stroke-width="0.3" />
+							</svg>
+						</a>
+					</div>
+					<ul class="category__list">
+						<li class="category__item"><a class="category__link" href="#"><img src="images/category/css-icon.png"
+									alt="">
+								<h4>CSS</h4>
+							</a></li>
+						<li class="category__item"><a class="category__link" href="#"><img src="images/category/js-icon.png" alt="">
+								<h4>javascript</h4>
+							</a></li>
+						<li class="category__item"><a class="category__link" href="#"><img src="images/category/tailw-icon.png"
+									alt="">
+								<h4>Tailwind</h4>
+							</a></li>
+						<li class="category__item"><a class="category__link" href="#"><img src="images/category/vue-icon.png"
+									alt="">
+								<h4>Vue JS</h4>
+							</a></li>
+						<li class="category__item"><a class="category__link" href="#"><img src="images/category/react-icon.png"
+									alt="">
+								<h4>React JS</h4>
+							</a></li>
+					</ul>
+				</div>
+			</section>
+		</div>
+
+
+		<div class="main__content">
+			<section class="featured-articles">
+				<div class="container">
+
+					<div class="featured-articles__top">
+						<h3>Featured Article</h3>
+						<a href="#">see all article
+							<svg class="icon" width="7" height="15" viewBox="0 0 7 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M1.42694 0.156494C1.56761 0.173496 1.70287 0.223983 1.82343 0.303955C1.94256 0.383035 2.04476 0.489022 2.12518 0.613525L6.22968 6.59888L6.28046 6.67798C6.39149 6.86777 6.45036 7.09115 6.45038 7.3186C6.45038 7.57849 6.3734 7.83303 6.22968 8.03833L6.2287 8.03931L1.97968 14.0256C1.88143 14.1648 1.75447 14.2775 1.60858 14.3518C1.46578 14.4244 1.30917 14.4567 1.15155 14.4475C0.910764 14.448 0.681764 14.3498 0.503113 14.176C0.402713 14.0783 0.320345 13.9597 0.260925 13.8274C0.201563 13.6952 0.166046 13.5508 0.15448 13.4036C0.142959 13.2563 0.156013 13.1078 0.193542 12.9661C0.231052 12.8244 0.291913 12.6915 0.374207 12.5754L0.375183 12.5745L4.12128 7.31177L0.508972 2.04028V2.03931C0.428175 1.92213 0.368065 1.78878 0.332214 1.64673C0.296233 1.50412 0.284677 1.35467 0.298035 1.20728C0.311406 1.06001 0.350176 0.91684 0.411316 0.7854C0.472519 0.653884 0.555496 0.535837 0.65741 0.439697C0.758778 0.336303 0.878471 0.256702 1.00995 0.207275C1.1437 0.15705 1.28613 0.139511 1.42694 0.156494Z"
+									stroke="#2B2C34" stroke-width="0.3" />
+							</svg>
+						</a>
+					</div>
+
+					<div class="featured-articles__box">
+
+						<div class="featured__article article-shadows">
+
+							<a class="featured__article-img article-img" href="#"
+								style="background-image: url('./images/featured/featured-1.jpg');">
+							</a>
+
+							<h4 class="featured__article-title article-title">
+								<a href="#">
+									Fundamental of javascript
+								</a>
+							</h4>
+
+							<div class="featured__article-info">
+
+								<a href="#" class="featured__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="featured__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="featured__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+
+						<div class="featured__article article-shadows">
+
+							<a class="featured__article-img article-img" href="#"
+								style="background-image: url('./images/featured/featured-2.jpg');">
+							</a>
+
+							<h4 class="featured__article-title article-title">
+								<a href="#">
+									Grid CSS make your life easier
+								</a>
+							</h4>
+
+							<div class="featured__article-info">
+
+								<a href="#" class="featured__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="featured__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="featured__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="featured__article article-shadows">
+
+							<a class="featured__article-img article-img" href="#"
+								style="background-image: url('./images/featured/featured-3.jpg');">
+							</a>
+
+							<h4 class="featured__article-title article-title">
+								<a href="#">
+									Make animated light mode and dark mode toggle with CSS
+								</a>
+							</h4>
+
+							<div class="featured__article-info">
+
+								<a href="#" class="featured__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="featured__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="featured__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="featured__article article-shadows">
+
+							<a class="featured__article-img article-img" href="#"
+								style="background-image: url('./images/featured/featured-4.jpg');">
+							</a>
+
+							<h4 class="featured__article-title article-title">
+								<a href="#">
+									Make tic tac toe games with react JS
+								</a>
+							</h4>
+
+							<div class="featured__article-info">
+
+								<a href="#" class="featured__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="featured__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="featured__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+					</div>
+
+
+				</div>
+			</section>
+
+			<section class="css-articles">
+				<div class="container">
+
+					<div class="css-articles__top">
+						<h3>CSS</h3>
+						<a href="#">see all article
+							<svg class="icon" width="7" height="15" viewBox="0 0 7 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M1.42694 0.156494C1.56761 0.173496 1.70287 0.223983 1.82343 0.303955C1.94256 0.383035 2.04476 0.489022 2.12518 0.613525L6.22968 6.59888L6.28046 6.67798C6.39149 6.86777 6.45036 7.09115 6.45038 7.3186C6.45038 7.57849 6.3734 7.83303 6.22968 8.03833L6.2287 8.03931L1.97968 14.0256C1.88143 14.1648 1.75447 14.2775 1.60858 14.3518C1.46578 14.4244 1.30917 14.4567 1.15155 14.4475C0.910764 14.448 0.681764 14.3498 0.503113 14.176C0.402713 14.0783 0.320345 13.9597 0.260925 13.8274C0.201563 13.6952 0.166046 13.5508 0.15448 13.4036C0.142959 13.2563 0.156013 13.1078 0.193542 12.9661C0.231052 12.8244 0.291913 12.6915 0.374207 12.5754L0.375183 12.5745L4.12128 7.31177L0.508972 2.04028V2.03931C0.428175 1.92213 0.368065 1.78878 0.332214 1.64673C0.296233 1.50412 0.284677 1.35467 0.298035 1.20728C0.311406 1.06001 0.350176 0.91684 0.411316 0.7854C0.472519 0.653884 0.555496 0.535837 0.65741 0.439697C0.758778 0.336303 0.878471 0.256702 1.00995 0.207275C1.1437 0.15705 1.28613 0.139511 1.42694 0.156494Z"
+									stroke="#2B2C34" stroke-width="0.3" />
+							</svg>
+						</a>
+					</div>
+
+					<div class="css-articles__box">
+
+						<div class="css__article article-shadows">
+
+							<a class="css__article-img article-img" href="#" style="background-image: url('./images/css/css-1.jpg');">
+							</a>
+
+							<h4 class="css__article-title article-title">
+								<a href="#">
+									Flexbox cSS : Everything you need to know
+								</a>
+							</h4>
+
+							<div class="css__article-info">
+
+								<a href="#" class="css__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="css__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="css__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+
+						<div class="css__article article-shadows">
+
+							<a class="css__article-img article-img" href="#" style="background-image: url('./images/css/css-2.jpg');">
+							</a>
+
+							<h4 class="css__article-title article-title">
+								<a href="#">
+									Grid CSS make your life easier
+								</a>
+							</h4>
+
+							<div class="css__article-info">
+
+								<a href="#" class="css__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="css__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="css__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="css__article article-shadows">
+
+							<a class="css__article-img article-img" href="#" style="background-image: url('./images/css/css-3.jpg');">
+							</a>
+
+							<h4 class="css__article-title article-title">
+								<a href="#">
+									3 easy way to make div center
+								</a>
+							</h4>
+
+							<div class="css__article-info">
+
+								<a href="#" class="css__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="css__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="css__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="css__article article-shadows">
+
+							<a class="css__article-img article-img" href="#" style="background-image: url('./images/css/css-4.jpg');">
+							</a>
+
+							<h4 class="css__article-title article-title">
+								<a href="#">
+									Make animated light mode and dark mode toggle with CSS
+								</a>
+							</h4>
+
+							<div class="css__article-info">
+
+								<a href="#" class="css__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="css__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="css__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+					</div>
+
+
+				</div>
+			</section>
+
+			<section class="js-articles">
+				<div class="container">
+
+					<div class="js-articles__top">
+						<h3>javascript</h3>
+						<a href="#">see all article
+							<svg class="icon" width="7" height="15" viewBox="0 0 7 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M1.42694 0.156494C1.56761 0.173496 1.70287 0.223983 1.82343 0.303955C1.94256 0.383035 2.04476 0.489022 2.12518 0.613525L6.22968 6.59888L6.28046 6.67798C6.39149 6.86777 6.45036 7.09115 6.45038 7.3186C6.45038 7.57849 6.3734 7.83303 6.22968 8.03833L6.2287 8.03931L1.97968 14.0256C1.88143 14.1648 1.75447 14.2775 1.60858 14.3518C1.46578 14.4244 1.30917 14.4567 1.15155 14.4475C0.910764 14.448 0.681764 14.3498 0.503113 14.176C0.402713 14.0783 0.320345 13.9597 0.260925 13.8274C0.201563 13.6952 0.166046 13.5508 0.15448 13.4036C0.142959 13.2563 0.156013 13.1078 0.193542 12.9661C0.231052 12.8244 0.291913 12.6915 0.374207 12.5754L0.375183 12.5745L4.12128 7.31177L0.508972 2.04028V2.03931C0.428175 1.92213 0.368065 1.78878 0.332214 1.64673C0.296233 1.50412 0.284677 1.35467 0.298035 1.20728C0.311406 1.06001 0.350176 0.91684 0.411316 0.7854C0.472519 0.653884 0.555496 0.535837 0.65741 0.439697C0.758778 0.336303 0.878471 0.256702 1.00995 0.207275C1.1437 0.15705 1.28613 0.139511 1.42694 0.156494Z"
+									stroke="#2B2C34" stroke-width="0.3" />
+							</svg>
+						</a>
+					</div>
+
+					<div class="js-articles__box">
+
+						<div class="js__article article-shadows">
+
+							<a class="js__article-img article-img" href="#" style="background-image: url('./images/js/js-1.jpg');">
+							</a>
+
+							<h4 class="js__article-title article-title">
+								<a href="#">
+									array in javasript - Learn JS #3
+								</a>
+							</h4>
+
+							<div class="js__article-info">
+
+								<a href="#" class="js__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="js__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="js__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+
+						<div class="js__article article-shadows">
+
+							<a class="js__article-img article-img" href="#" style="background-image: url('./images/js/js-2.jpg');">
+							</a>
+
+							<h4 class="js__article-title article-title">
+								<a href="#">
+									Fundamental of javascript
+								</a>
+							</h4>
+
+							<div class="js__article-info">
+
+								<a href="#" class="js__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="js__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="js__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="js__article article-shadows">
+
+							<a class="js__article-img article-img" href="#" style="background-image: url('./images/js/js-3.jpg');">
+							</a>
+
+							<h4 class="js__article-title article-title">
+								<a href="#">
+									7 project with javascript you must try for your portfolio
+								</a>
+							</h4>
+
+							<div class="js__article-info">
+
+								<a href="#" class="js__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="js__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="js__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="js__article article-shadows">
+
+							<a class="js__article-img article-img" href="#" style="background-image: url('./images/js/js-4.jpg');">
+							</a>
+
+							<h4 class="js__article-title article-title">
+								<a href="#">
+									make simple calculator with javascript
+								</a>
+							</h4>
+
+							<div class="js__article-info">
+
+								<a href="#" class="js__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="js__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="js__article-date article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+					</div>
+
+
+				</div>
+			</section>
+
+			<section class="react-articles">
+				<div class="container">
+
+					<div class="react-articles__top">
+						<h3>React JS</h3>
+						<a href="#">see all article
+							<svg class="icon" width="7" height="15" viewBox="0 0 7 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M1.42694 0.156494C1.56761 0.173496 1.70287 0.223983 1.82343 0.303955C1.94256 0.383035 2.04476 0.489022 2.12518 0.613525L6.22968 6.59888L6.28046 6.67798C6.39149 6.86777 6.45036 7.09115 6.45038 7.3186C6.45038 7.57849 6.3734 7.83303 6.22968 8.03833L6.2287 8.03931L1.97968 14.0256C1.88143 14.1648 1.75447 14.2775 1.60858 14.3518C1.46578 14.4244 1.30917 14.4567 1.15155 14.4475C0.910764 14.448 0.681764 14.3498 0.503113 14.176C0.402713 14.0783 0.320345 13.9597 0.260925 13.8274C0.201563 13.6952 0.166046 13.5508 0.15448 13.4036C0.142959 13.2563 0.156013 13.1078 0.193542 12.9661C0.231052 12.8244 0.291913 12.6915 0.374207 12.5754L0.375183 12.5745L4.12128 7.31177L0.508972 2.04028V2.03931C0.428175 1.92213 0.368065 1.78878 0.332214 1.64673C0.296233 1.50412 0.284677 1.35467 0.298035 1.20728C0.311406 1.06001 0.350176 0.91684 0.411316 0.7854C0.472519 0.653884 0.555496 0.535837 0.65741 0.439697C0.758778 0.336303 0.878471 0.256702 1.00995 0.207275C1.1437 0.15705 1.28613 0.139511 1.42694 0.156494Z"
+									stroke="#2B2C34" stroke-width="0.3" />
+							</svg>
+						</a>
+					</div>
+
+					<div class="react-articles__box">
+
+						<div class="react__article article-shadows">
+
+							<a class="react__article-img article-img" href="#"
+								style="background-image: url('./images/react/react-1.jpg');">
+							</a>
+
+							<h4 class="react__article-title article-title">
+								<a href="#">
+									first month of leaning react jS
+								</a>
+							</h4>
+
+							<div class="react__article-info">
+
+								<a href="#" class="react__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="react__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="react__article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+
+						<div class="react__article article-shadows">
+
+							<a class="react__article-img article-img" href="#"
+								style="background-image: url('./images/react/react-2.jpg');">
+							</a>
+
+							<h4 class="react__article-title article-title">
+								<a href="#">
+									build markdown editor with react JS
+								</a>
+							</h4>
+
+							<div class="react__article-info">
+
+								<a href="#" class="react__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="react__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="react__article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="react__article article-shadows">
+
+							<a class="react__article-img article-img" href="#"
+								style="background-image: url('./images/react/react-3.jpg');">
+							</a>
+
+							<h4 class="react__article-title article-title">
+								<a href="#">
+									getting started with react JS
+								</a>
+							</h4>
+
+							<div class="react__article-info">
+
+								<a href="#" class="react__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="react__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="react__article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="react__article article-shadows">
+
+							<a class="react__article-img article-img" href="#"
+								style="background-image: url('./images/react/react-4.jpg');">
+							</a>
+
+							<h4 class="react__article-title article-title">
+								<a href="#">
+									Make tic tac toe games with react JS
+								</a>
+							</h4>
+
+							<div class="react__article-info">
+
+								<a href="#" class="react__article-author article-author"
+									style="background-image: url('./images/author-photo.jpg');">
+								</a>
+
+
+								<div>
+									<a class="react__article-name article-name" href="#">
+										<h4>Dasteen</h4>
+									</a>
+									<p class="react__article-date">Jan 10, 2022 <span>&#8226;</span> 3 min read</p>
+								</div>
+
+							</div>
+						</div>
+
+					</div>
+
+
+				</div>
+			</section>
+		</div>
+
+		<section class="more">
+			<div class="container">
+				<a href="#" class="more-article">More Article</a>
+
+			</div>
+		</section>
+
+	</main>
+
+	<section class="subscribe">
+		<div class="container">
+
+			<div class="subscribe__inner">
+				<div class="subscribe__img" style="background-image: url(./images/subscribe-img.jpg);"></div>
+				<h2 class="subscribe__title">Subscribe For the lastest updates</h2>
+				<p class="subscribe__text">Subscribe to newsletter and never miss the new post every week.</p>
+				<form class="form">
+					<input class="info__input" type="text" placeholder="Enter your email here....">
+					<button class="info__btn" type="submit">Subscribe</button>
+				</form>
+			</div>
+
+		</div>
+
+	</section>
+
+	<footer class="footer">
+		<div class="container">
+
+			<div class="footer__top">
+				<div class="footer__about">
+					<a class="logo" href="#"><img src="images/logo.svg" alt=""></a>
+					<p class="footer__about-text">Digitaldastin by Dastin Darmawan</p>
+
+					<div class="footer__social-link">
+						<a href="#">
+							<svg class="soc-ic-m" width="30" height="30" viewBox="0 0 30 30" fill="none"
+								xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+								<rect width="30" height="30" fill="url(#pattern0_18580_312)" />
+								<defs>
+									<pattern id="pattern0_18580_312" patternContentUnits="objectBoundingBox" width="1" height="1">
+										<use xlink:href="#image0_18580_312" transform="scale(0.0333333)" />
+									</pattern>
+									<image id="image0_18580_312" width="30" height="30" preserveAspectRatio="none"
+										xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAABmJLR0QA/wD/AP+gvaeTAAABQklEQVRIie2WPUvEQBCGH21U8AsU9EcIp5WNlYV42FkIglhdoaL4h7TSQiy1FkFsVRDFSovLIVbWFkIsMgebcXO3E/ZQMS8s7M6+zLMzyZJApf+oFaAFpJFGAtRDwElEaHs0NaTPA05DTldCOVZ/jyBd9WvBT8AwWZva46LAO+N4xoEr62H0i3FC/vkseTzXKsejx2MGp8CC8tyq/c2AHKXAi8Ck41l39t6BaSvY8nJtOfNT4FnmR8CqIU+hiiq+BGqOb0/2amSt75YjJ+t12nfmh8AZMAjMGfN41aniD2DK8Y4CB3yvKHrFA8COAqwZcwSDP4E34FXW22TtBdgARsqAfdIt2pX4BPAisYbE7mR9r3Loe26+x8dqb1biD8C8zG+AMeUbAs47gavP4o+CWz3gJCGmOnH/u5rAcsQiKv0RfQFIbK5XBTVDewAAAABJRU5ErkJggg==" />
+								</defs>
+							</svg>
+
+
+						</a>
+						<a href="#">
+							<svg class="soc-ic" width="24" height="20" viewBox="0 0 24 20" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M23 1.01006C22.0424 1.68553 20.9821 2.20217 19.86 2.54006C19.2577 1.84757 18.4573 1.35675 17.567 1.13398C16.6767 0.911216 15.7395 0.967251 14.8821 1.29451C14.0247 1.62177 13.2884 2.20446 12.773 2.96377C12.2575 3.72309 11.9877 4.62239 12 5.54006V6.54006C10.2426 6.58562 8.50127 6.19587 6.93101 5.4055C5.36074 4.61513 4.01032 3.44869 3 2.01006C3 2.01006 -1 11.0101 8 15.0101C5.94053 16.408 3.48716 17.109 1 17.0101C10 22.0101 21 17.0101 21 5.51006C20.9991 5.23151 20.9723 4.95365 20.92 4.68006C21.9406 3.67355 22.6608 2.40277 23 1.01006V1.01006Z"
+									stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+							</svg>
+						</a>
+						<a href="#">
+							<svg class="soc-ic" width="24" height="24" viewBox="0 0 24 24" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M17 2H7C4.23858 2 2 4.23858 2 7V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V7C22 4.23858 19.7614 2 17 2Z"
+									stroke="#2B2C34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+								<path
+									d="M16 11.3701C16.1234 12.2023 15.9812 13.0523 15.5937 13.7991C15.2062 14.5459 14.5931 15.1515 13.8416 15.5297C13.0901 15.908 12.2384 16.0397 11.4077 15.906C10.5771 15.7723 9.80971 15.3801 9.21479 14.7852C8.61987 14.1903 8.22768 13.4229 8.09402 12.5923C7.96035 11.7616 8.09202 10.91 8.47028 10.1584C8.84854 9.40691 9.45414 8.7938 10.2009 8.4063C10.9477 8.0188 11.7977 7.87665 12.63 8.00006C13.4789 8.12594 14.2648 8.52152 14.8716 9.12836C15.4785 9.73521 15.8741 10.5211 16 11.3701Z"
+									stroke="#2B2C34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+								<path d="M17.5 6.5H17.51" stroke="#2B2C34" stroke-width="2" stroke-linecap="round"
+									stroke-linejoin="round" />
+							</svg>
+						</a>
+						<a href="#">
+							<svg class="soc-ic" width="24" height="24" viewBox="0 0 24 24" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8V8Z"
+									stroke="#2B2C34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+								<path d="M6 9H2V21H6V9Z" stroke="#2B2C34" stroke-width="2" stroke-linecap="round"
+									stroke-linejoin="round" />
+								<path
+									d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z"
+									stroke="#2B2C34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+							</svg>
+						</a>
+					</div>
+				</div>
+				<ul class="footer__menu">
+					<li class="footer__menu-item">
+						<div class="footer__menu-title">Category</div>
+						<a href="#" class="footer__item">CSS</a>
+						<a href="#" class="footer__item">Javascript</a>
+						<a href="#" class="footer__item">Tailwind</a>
+						<a href="#" class="footer__item">React JS</a>
+						<a href="#" class="footer__item">More Category</a>
+					</li>
+					<li class="footer__menu-item">
+						<div class="footer__menu-title">About Me</div>
+						<a href="#" class="footer__item">About Me</a>
+						<a href="#" class="footer__item">Projects</a>
+						<a href="#" class="footer__item">Achievement</a>
+					</li>
+					<li class="footer__menu-item">
+						<div class="footer__menu-title">Get in touch</div>
+						<a class="footer__item" href="tel:+628XXXXXXXX">+62-8XXX-XXX-XX</a>
+						<a class="footer__item" href="mailto:https://demo@gmail.com">demo@gmail.com</a>
+					</li>
+					<li class="footer__menu-item">
+						<div class="footer__menu-title">Follow Us</div>
+						<a href="#" class="footer__item">Medium</a>
+						<a href="#" class="footer__item">Instagram</a>
+						<a href="#" class="footer__item">Twitter</a>
+						<a href="#" class="footer__item">Facebook</a>
+
+					</li>
+				</ul>
+			</div>
+			<hr class="line">
+			<div class="footer__bottom">
+				<p class="copyright"><span>&copy</span>2025 Digitaldastin</p>
+			</div>
+
+		</div>
+	</footer>
+
+</body>
+
+</html>

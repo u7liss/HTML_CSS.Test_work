@@ -1,0 +1,610 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+
+.header {
+	background-color: #EFF0F3;
+	padding-bottom: 284px;
+}
+
+.container {
+	padding: 0 15px;
+	max-width: 1282px;
+	margin: 0 auto;
+}
+
+.header__top {
+	box-shadow: 4px 6px 13px 0 #D7D7D740;
+	padding-top: 15px;
+	align-items: center;
+	width: 100%;
+	height: 86px;
+	margin-bottom: 164px;
+}
+
+.header__inner .logo {
+	padding-top: 9px;
+}
+
+.header__inner,
+.menu,
+.menu__list {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 51px;
+}
+
+.menu__link {
+	font-family: "Plus Jakarta Sans", sans-serif;
+	font-weight: 700;
+	font-size: 20px;
+	text-transform: capitalize;
+	color: #2B2C34;
+	transition-duration: .3s;
+}
+
+.menu__link:hover {
+	color: #2b2c34ad;
+	transition-duration: .3s;
+}
+
+.search-container {
+	display: flex;
+	align-items: center;
+	position: relative;
+}
+
+.search-input {
+	padding: 16px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	width: 0;
+	height: 0;
+	opacity: 0;
+	transition: all .5s;
+	position: absolute;
+	font-size: 18px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.search-input::placeholder {
+	font-size: 16px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.search-button {
+	font-family: "Plus Jakarta Sans", sans-serif;
+	background: none;
+	border: none;
+	cursor: pointer;
+	font-weight: 700;
+	font-size: 20px;
+	text-transform: capitalize;
+}
+
+.search-button img {
+	margin-right: 10px;
+}
+
+.search-container:hover .search-button {
+	opacity: 0;
+	transition: all .5s;
+}
+
+.search-container:hover .search-input {
+	transition: all .5s;
+	width: 200%;
+	height: 100%;
+	opacity: 1;
+	margin-left: -47px;
+}
+
+.buy-coffee-button {
+	font-family: "Plus Jakarta Sans", sans-serif;
+	background: #6246EA;
+	width: 213px;
+	height: 44px;
+	border: none;
+	border-radius: 4px;
+	font-weight: 700;
+	font-size: 18px;
+	text-transform: capitalize;
+	color: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	transition-duration: .4s;
+}
+
+.buy-coffee-button:hover {
+	background: #6246eac7;
+	transition-duration: .2s;
+}
+
+/* --------------header__info--------------------------- */
+
+.info__inner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.info__left {
+	width: 664px;
+	height: 345px;
+}
+
+.info__title {
+	font-weight: 700;
+	font-size: 64px;
+	line-height: 1.25;
+	text-transform: capitalize;
+	color: #2B2C34;
+	width: 617px;
+	margin-bottom: 31px;
+}
+
+.info__text {
+	font-weight: 400;
+	font-size: 20px;
+	padding-left: 9px;
+	line-height: 1.2;
+	border-left: 3px solid #2B2C34;
+	margin-bottom: 29px;
+	color: #9A9494;
+	padding-top: 4px;
+	padding-bottom: 3px;
+}
+
+.form {
+	display: flex;
+	justify-content: start;
+	align-items: center;
+}
+
+.info__input {
+	font-family: "Plus Jakarta Sans", sans-serif;
+	width: 444px;
+	height: 67px;
+	border-radius: 8px;
+	background-color: #fff;
+	border: none;
+	padding-left: 25px;
+	margin-right: 20px;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.info__input::placeholder {
+	font-family: "Plus Jakarta Sans", sans-serif;
+	font-weight: 400;
+	font-size: 20px;
+	color: #c0c0c0;
+
+}
+
+.info__btn:hover {
+	background-color: #6246eaab;
+	transition-duration: .2s;
+}
+
+.info__btn {
+	width: 145px;
+	height: 67px;
+	border: none;
+	border-radius: 8px;
+	background: #6246EA;
+	color: #fff;
+	font-family: "Plus Jakarta Sans", sans-serif;
+	font-weight: 700;
+	font-size: 20px;
+	text-transform: capitalize;
+	transition-duration: .2s;
+}
+
+/*  ------------------- main -------------- */
+.main {
+	padding-bottom: 80px;
+}
+
+/* ------------------main classification------------------ *
+/*  ------------------- section category -------------- */
+.category {
+	background: #EFF0F3;
+	padding-bottom: 73px;
+	padding-top: 43px;
+}
+
+.category__top,
+.featured-articles__top,
+.css-articles__top,
+.js-articles__top,
+.react-articles__top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.category__top h3,
+.featured-articles__top h3,
+.css-articles__top h3,
+.js-articles__top h3,
+.react-articles__top h3 {
+	font-weight: 700;
+	font-size: 24px;
+	text-transform: capitalize;
+	color: #2B2C34;
+
+}
+
+.category__top a,
+.featured-articles__top a,
+.css-articles__top a,
+.js-articles__top a,
+.react-articles__top a {
+	font-weight: 700;
+	font-size: 20px;
+	text-transform: capitalize;
+	margin-right: 7px;
+}
+
+.category__top .icon,
+.featured-articles__top .icon,
+.css-articles__top .icon,
+.js-articles__top .icon,
+.react-articles__top .icon {
+	margin-left: 10px;
+	fill: #2B2C34;
+}
+
+.category__top a:hover,
+.featured-articles__top a:hover,
+.css-articles__top a:hover,
+.js-articles__top a:hover,
+.react-articles__top a:hover {
+	color: #2b2c349c;
+	transition-duration: .3s;
+}
+
+.category__top a:hover .icon,
+.featured-articles__top a:hover .icon,
+.css-articles__top a:hover .icon,
+.js-articles__top a:hover .icon,
+.react-articles__top a:hover .icon {
+	fill: #2b2c349c;
+	transition-duration: .2s;
+}
+
+.category__list {
+	padding-top: 50px;
+}
+
+.category__list,
+.featured-articles__box,
+.css-articles__box,
+.js-articles__box,
+.react-articles__box {
+	display: flex;
+	justify-content: space-between;
+}
+
+.category__link {
+	height: 280px;
+	width: 220px;
+	background: #FFFFFE;
+	font-family: "Plus Jakarta Sans", sans-serif;
+	display: inline-block;
+	border-radius: 8px;
+	font-weight: 700;
+	font-size: 24px;
+	text-transform: capitalize;
+	padding: 65px 30px;
+	transition-duration: .3s;
+	box-shadow: 4px 6px 13px 0 #D7D7D740;
+}
+
+.category__link img {
+	margin-bottom: 27px;
+}
+
+.category__link:hover {
+	background: #6246EA;
+	transition-duration: .3s;
+	box-shadow: 4px 6px 13px 0 #71717140;
+}
+
+#category {
+	transition: all 5s ease;
+}
+
+
+/* ----------main content---------------- */
+
+.main__content {
+	display: flex;
+	justify-content: start;
+	flex-direction: column;
+	gap: 85px;
+	margin-bottom: 75px;
+}
+
+/* ------------------- section featured-------------- */
+
+.featured-articles {
+	padding-top: 80px;
+}
+
+.featured-articles__box,
+.css-articles__box,
+.js-articles__box,
+.react-articles__box {
+	padding-top: 32px;
+}
+
+.featured__article,
+.css__article,
+.js__article,
+.react__article {
+	width: 300px;
+	height: 425px;
+	padding: 20px;
+	border-radius: 12px;
+	background-color: #fff;
+}
+
+.featured__article-img,
+.css__article-img,
+.js__article-img,
+.react__article-img {
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: top;
+	text-align: center;
+	height: 198px;
+	width: 260px;
+	display: inline-block;
+	margin-bottom: 19px;
+}
+
+.featured__article-title,
+.css__article-title,
+.js__article-title,
+.react__article-title {
+	margin-bottom: 30px;
+	display: inline-block;
+	height: 75px;
+	width: 260px;
+	font-weight: 700;
+	font-size: 20px;
+	text-transform: capitalize;
+}
+
+.article-shadows {
+	transition-duration: .3s;
+}
+
+.article-shadows:has(.article-author:hover),
+.article-shadows:has(.article-title:hover),
+.article-shadows:has(.article-name:hover),
+.article-shadows:has(.article-img:hover) {
+	box-shadow: 4px 6px 13px 0 #D7D7D740;
+	transition-duration: .3s;
+}
+
+.featured__article-author,
+.css__article-author,
+.js__article-author,
+.react__article-author {
+	width: 57px;
+	height: 57px;
+	display: inline-block;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: left;
+}
+
+.article-name {
+	font-family: "Plus Jakarta Sans", sans-serif;
+	display: inline-block;
+	font-weight: 600;
+	font-size: 16px;
+}
+
+.article-date span {
+	font-size: 11px;
+	padding: 0 9px;
+	vertical-align: top;
+	margin-top: 2px;
+	display: inline-block;
+}
+
+.featured__article-info,
+.css__article-info,
+.js__article-info,
+.react__article-info {
+	display: flex;
+	justify-content: start;
+	gap: 19px;
+	align-items: center;
+}
+
+.featured__article-date,
+.css__article-date,
+.js__article-date,
+.react__article-date {
+	font-weight: 400;
+	font-size: 14px;
+	text-transform: capitalize;
+	color: #2B2C34;
+}
+
+.more {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.more-article:hover {
+	background-color: #6246eaab;
+	transition-duration: .3s;
+}
+
+.more-article {
+	display: inline-block;
+	width: 165px;
+	height: 64px;
+	text-align: center;
+	border-radius: 8px;
+	padding: 20px 23px 19px 23px;
+	background: #6246EA;
+	font-family: Plus Jakarta Sans, sans-serif;
+	font-weight: 700;
+	font-size: 20px;
+	color: #FFFFFE;
+	text-transform: capitalize;
+	transition-duration: .3s;
+}
+
+.subscribe {
+	background: #EFF0F3;
+	padding: 58px 0;
+
+}
+
+.subscribe__inner {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.subscribe__img {
+	width: 130px;
+	height: 130px;
+	border-radius: 50%;
+	margin-bottom: 30px;
+}
+
+.subscribe__title {
+	font-weight: 700;
+	font-size: 36px;
+	text-transform: capitalize;
+	color: #2B2C34;
+	margin-bottom: 10px;
+}
+
+.subscribe__text {
+	font-weight: 400;
+	font-size: 20px;
+	color: #C0C0C0;
+	margin-bottom: 30px;
+
+}
+
+/* --------------footer---------------- */
+
+.footer {
+	background: #E4E5E9;
+	padding-top: 70px;
+}
+
+.footer__top {
+	margin-bottom: 50px;
+	display: flex;
+	justify-content: space-between;
+}
+
+.footer__about {
+	width: 284px;
+}
+
+.footer__about .logo {
+	margin-bottom: 16px;
+	display: inline-block;
+}
+
+.footer__social-link {
+	width: 190px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.footer__social-link .soc-ic path {
+	stroke: #2B2C34;
+	transition-duration: .3s;
+}
+
+.footer__social-link .soc-ic:hover path,
+.footer__social-link .soc-ic-m:hover {
+	stroke: #6246EA;
+	transition-duration: .3s;
+}
+
+.footer__menu {
+	display: flex;
+	justify-content: space-between;
+	gap: 95px;
+	width: 805px;
+}
+
+.footer__about-text {
+	font-weight: 400;
+	font-size: 18px;
+	color: #000000;
+	margin-bottom: 20px;
+}
+
+.footer__menu-title {
+	font-weight: 700;
+	font-size: 20px;
+	text-transform: uppercase;
+	margin-bottom: 25px;
+}
+
+.footer__item {
+	display: block;
+	font-family: Plus Jakarta Sans, sans-serif;
+	font-weight: 400;
+	font-size: 18px;
+	color: #2B2C34;
+	transition-duration: .3s;
+}
+
+.footer__item:hover {
+	color: #2b2c349c;
+	transition-duration: .3s;
+}
+
+.footer__item:not(:last-child) {
+	margin-bottom: 20px;
+}
+
+.line {
+	width: 100%;
+	height: 0;
+	border: 1px solid #C0C0C0
+}
+
+.footer__bottom {
+	display: flex;
+	justify-content: start;
+	align-items: center;
+	text-align: center;
+	height: 70px;
+}
+
+.copyright {
+	font-weight: 400;
+	font-size: 14px;
+}
